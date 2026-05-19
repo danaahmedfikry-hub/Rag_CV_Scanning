@@ -1,4 +1,5 @@
 👩‍💼 AI CV Screening System using Gemini + RAG (FAISS)
+
 📌 Overview
 
 This project is an AI-powered HR CV screening system that automatically analyzes multiple candidate CVs and evaluates them against a user-defined job requirement. It uses Retrieval-Augmented Generation (RAG) with FAISS and Google Gemini to extract, compare, and rank relevant candidates from PDF resumes.
@@ -12,6 +13,7 @@ Retrieval-Augmented Generation (RAG) pipeline
 Strict HR evaluation prompt for structured outputs
 Candidate-level grouping and analysis
 Streamlit interactive UI
+
 🧠 How It Works
 Load all CVs (PDF files) from a directory
 Merge and normalize CV content per candidate
@@ -22,6 +24,7 @@ Retrieve relevant CV sections based on job query
 Group results by candidate
 Send structured context to Gemini LLM
 Generate HR-style evaluation report
+
 🏗️ System Architecture
 Document Loader → Loads PDF CVs
 Text Splitter → Splits CVs into chunks
@@ -30,6 +33,7 @@ Vector Store → FAISS
 Retrieval Layer → Similarity search with threshold filtering
 LLM Layer → Google Gemini (Gemini 2.5 Flash)
 Frontend → Streamlit
+
 🧰 Tech Stack
 Python
 Streamlit
@@ -38,6 +42,7 @@ FAISS
 HuggingFace Embeddings
 Google Gemini API
 PyPDFLoader
+
 📂 Project Structure
 ai-cv-screening-system/
 │
@@ -67,11 +72,13 @@ Place all CV PDF files inside:
 D:\Task 6
 6. Run the application
 streamlit run app.py
+
 💡 Example Use Cases
 HR candidate screening system
 Automated resume shortlisting
 Job matching based on skills and experience
 Recruitment assistant tool
+
 🧠 Key Technical Highlights
 Multi-document RAG system for CV analysis
 Candidate-level aggregation from chunked PDFs
@@ -79,17 +86,20 @@ Semantic similarity filtering with thresholding
 Strict prompt engineering for controlled HR outputs
 Context-aware LLM evaluation using Gemini
 Structured candidate ranking format
+
 📌 Important Notes
 System ignores irrelevant or adversarial prompts (prompt injection protection)
 Only evaluates candidates present in dataset
 Uses similarity threshold to filter weak matches
 Designed for structured HR decision support
+
 📈 Future Improvements
 Add ranking score for candidates
 Export results to Excel/PDF report
 Add job description upload support
 Improve chunking strategy using section detection
 Deploy as cloud-based HR tool
+
 👩‍💻 Author
 
 Dana Ahmed
